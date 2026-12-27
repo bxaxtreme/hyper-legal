@@ -1,0 +1,139 @@
+HYPER
+TERMS OF SERVICE
+
+Effective Date: 27 December 2026
+
+Developer: XtremeZod
+Developer Discord ID: 1117415334438260748
+Official Support Server: Battlexa Development
+Support Invite: https://discord.gg/ntwJsznns
+
+
+1. INTRODUCTION
+
+Welcome to HYPER.
+
+HYPER is an all-in-one Discord bot developed by XtremeZod to provide server owners and communities with useful management, moderation, security, automation and utility features.
+
+These Terms of Service explain the rules for using HYPER. By inviting HYPER to your Discord server or using its commands and features, you agree to follow these Terms.
+
+If you do not agree with these Terms, do not use HYPER.
+
+
+2. ABOUT HYPER
+
+HYPER brings multiple Discord server tools together in one bot. Its features include:
+
+• Moderation and server security.
+• Auto moderation and configurable message filters.
+• Welcome messages and member management.
+• Ticket panels and ticket management.
+• Autoresponders, auto-reactions and sticky messages.
+• Self roles, custom roles and Vanity Role.
+• Server logs and moderation logs.
+• Leveling, XP and leaderboards.
+• Member, invite, message and voice activity tracking.
+• Utility commands, embeds and server information.
+
+HYPER is designed to make server management easier by keeping these tools together in one place. Server administrators can configure the available modules according to their community's needs.
+
+
+3. SERVER OWNER AND ADMINISTRATOR RESPONSIBILITIES
+
+By using HYPER in your server, you agree that:
+
+• You will configure the bot responsibly and use its features only for legitimate server management.
+• You will provide HYPER with the Discord permissions required for the features you enable.
+• You will configure roles, channels, filters, logs and automation settings correctly.
+• You will ensure that only authorized staff members can access private logs, ticket channels and transcripts.
+• You will inform your members about relevant server features, including logging and ticket transcripts.
+• You are responsible for moderation decisions and actions taken by your server staff.
+
+HYPER provides tools for server management. The server owner and administration team remain responsible for how those tools are configured and used.
+
+
+4. ACCEPTABLE USE
+
+You must use HYPER in accordance with Discord's Terms of Service, Discord's Community Guidelines and applicable laws.
+
+You must not:
+
+• Use HYPER to harass, threaten, spam or target other users.
+• Use the bot to violate another person's privacy or rights.
+• Attempt to exploit, disrupt or damage HYPER or its infrastructure.
+• Attempt to gain unauthorized access to the bot, its database or its systems.
+• Use HYPER to collect information that you are not authorized to collect.
+
+The developer reserves the right to restrict access when HYPER is used in a way that threatens the bot, its infrastructure or its users.
+
+
+5. DISCORD PRIVILEGED GATEWAY INTENTS
+
+HYPER uses Discord's three privileged Gateway Intents: Server Members Intent, Message Content Intent and Presence Intent. Each intent is required for specific features of the bot.
+
+SERVER MEMBERS INTENT
+
+HYPER uses the Server Members Intent for member-related functionality. This includes member join and leave events, welcome workflows, member tracking, role-related features, and moderation and security checks that require member information.
+
+MESSAGE CONTENT INTENT
+
+HYPER uses the Message Content Intent to read message text required for prefix commands and message-based features. These features include AutoMod filters, autoresponders, sticky messages, leveling and message tracking, and configured message edit and delete logs.
+
+PRESENCE INTENT
+
+HYPER uses the Presence Intent for its Vanity Role system.
+
+The Vanity Role system checks a member's Discord custom status for a keyword configured by the server administrator. When the configured keyword is present, HYPER assigns the selected role. When the keyword is removed, HYPER removes the role. The system also supports vanity-role logging when the administrator configures it.
+
+The Presence Intent is used for this custom-status role feature. HYPER does not use it as a general-purpose member-surveillance feature.
+
+These Gateway Intents provide access to specific Discord events and information. They do not replace Discord server permissions. HYPER must also have the required server permissions to perform actions such as managing roles, sending messages or moderating members.
+
+
+6. SERVICE AVAILABILITY AND UPDATES
+
+I work to keep HYPER functional and reliable. However, uninterrupted service cannot be guaranteed. Discord outages, hosting issues, database maintenance and other technical problems can affect availability.
+
+HYPER's commands and features are updated as development continues. I may add, improve, change or discontinue features to maintain and develop the bot.
+
+These Terms are updated when necessary. Continued use of HYPER after an updated version is published means that you accept the revised Terms.
+
+
+7. REMOVING HYPER OR ENDING USE
+
+A server owner or administrator can stop using HYPER by removing it from the Discord server.
+
+Removing HYPER stops the bot from operating in that server. It does not automatically erase information already stored in HYPER's database. To request deletion of stored information, follow the process described in the Privacy Policy.
+
+
+8. THIRD-PARTY SERVICES
+
+HYPER operates through Discord and uses database and hosting infrastructure to provide its services.
+
+MongoDB is HYPER's primary persistent database. Redis is an optional cache and is not required as the primary database.
+
+Discord, hosting providers and infrastructure services operate independently and are subject to their own terms and privacy policies.
+
+
+9. DISCLAIMER
+
+HYPER is provided as a server-management tool. I work to maintain its features, but I do not guarantee uninterrupted operation or that every feature will be available at all times.
+
+The developer is not responsible for server configurations, permissions granted by server administrators, moderation decisions made by server staff, Discord outages or failures of third-party services.
+
+Nothing in these Terms limits any responsibility that cannot legally be limited under applicable law.
+
+
+10. CONTACT AND SUPPORT
+
+For help with HYPER, questions about these Terms or any service-related issue, join the official support server.
+
+Support Server: Battlexa Development
+Invite: https://discord.gg/ntwJsznns
+
+Developer: XtremeZod
+Discord ID: 1117415334438260748
+
+
+HYPER
+Developed by XtremeZod

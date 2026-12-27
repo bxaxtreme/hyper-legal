@@ -1,0 +1,229 @@
+HYPER
+PRIVACY POLICY
+
+Effective Date: 27 December 2026
+
+Developer: XtremeZod
+Developer Discord ID: 1117415334438260748
+Official Support Server: Battlexa Development
+Support Invite: https://discord.gg/ntwJsznns
+
+
+1. INTRODUCTION
+
+Your privacy matters.
+
+I developed HYPER to provide Discord communities with moderation, security, automation, role management, ticket, leveling, logging and utility features. This Privacy Policy explains what information HYPER handles, why it is used, how it is stored, and how you can request its deletion.
+
+By using HYPER or interacting with it in a server, you acknowledge the data practices described in this Policy.
+
+Discord independently processes information under its own Privacy Policy. This document covers information handled by HYPER.
+
+
+2. INFORMATION HYPER HANDLES
+
+HYPER processes the information required to operate its features. The information includes:
+
+DISCORD IDENTIFIERS
+HYPER uses Discord User IDs, Server IDs, Channel IDs, Role IDs and Message IDs to identify the relevant users, servers, channels, roles and messages when commands and features are used.
+
+SERVER SETTINGS
+HYPER stores server configurations such as command prefixes, enabled modules, selected channels and roles, welcome settings, AutoMod rules, Vanity Role keywords, autoresponder settings, ticket configurations and logging preferences.
+
+MESSAGE INFORMATION
+HYPER reads message content to process prefix commands and operate message-based features. These include AutoMod, autoresponders, sticky messages, leveling and message tracking. When message logging is configured, HYPER processes the relevant message content for edit and delete logs.
+
+MEMBER INFORMATION AND EVENTS
+HYPER processes member-related events and identifiers for welcome workflows, join and leave records, member tracking, role features, moderation and security tools.
+
+CUSTOM STATUS INFORMATION
+HYPER checks Discord custom-status text for the keyword configured in a server's Vanity Role settings. This check is used to assign or remove the role selected by that server's administrator.
+
+VOICE ACTIVITY
+HYPER processes voice-state events to calculate voice activity time for server tracking and statistics.
+
+TICKET INFORMATION
+HYPER stores ticket-related information, including ticket owner, ticket channel, ticket status, staff claim details and ticket configuration. When ticket transcripts are enabled, ticket messages are included in the transcript sent to the channel configured by the server administrator.
+
+USAGE AND TECHNICAL RECORDS
+HYPER processes command usage information and operational logs to maintain the bot, monitor feature operation and troubleshoot technical issues.
+
+
+3. WHY HYPER USES THIS INFORMATION
+
+HYPER uses the information described above to:
+
+• Respond to commands and interactions.
+• Operate moderation, security and AutoMod features.
+• Send welcome messages and handle member-related events.
+• Manage tickets and generate configured transcripts.
+• Operate autoresponders, auto-reactions and sticky messages.
+• Assign and remove roles through configured role systems, including Vanity Role.
+• Maintain leveling, XP, leaderboards and server statistics.
+• Record configured message, moderation and server logs.
+• Calculate member, invite, message and voice activity statistics.
+• Save server settings and feature data so configurations continue working after bot restarts.
+• Maintain, secure and troubleshoot HYPER.
+
+
+4. DISCORD PRIVILEGED GATEWAY INTENTS
+
+HYPER uses all three Discord privileged Gateway Intents. Each one supports specific features:
+
+SERVER MEMBERS INTENT
+
+HYPER uses this intent to receive member-related events and information. It supports member join and leave handling, welcome workflows, member tracking, role-related features, and moderation and security checks.
+
+MESSAGE CONTENT INTENT
+
+HYPER uses this intent to read message text required for prefix commands and message-based features. It supports AutoMod filters, autoresponders, sticky messages, leveling, message tracking, and configured message edit and delete logs.
+
+PRESENCE INTENT
+
+HYPER uses this intent for the Vanity Role system.
+
+The Vanity Role system checks a member's Discord custom status against the keyword configured by the server administrator. When the keyword is present, HYPER assigns the configured role. When the keyword is removed, HYPER removes that role. Vanity-role logs are also available when configured by the administrator.
+
+The Presence Intent is used for the custom-status Vanity Role feature described in this section.
+
+Privileged Gateway Intents provide access to specific Discord events and information. They do not independently grant permissions to manage roles, send messages or moderate members. HYPER also requires the relevant server permissions to perform those actions.
+
+
+5. HOW HYPER STORES INFORMATION
+
+MONGODB
+
+MongoDB is HYPER's primary persistent database. HYPER stores server settings and feature records in MongoDB so that configurations and relevant data remain available when the bot restarts.
+
+Stored records include server configurations and data used by features such as leveling, warnings, member tracking, message statistics, voice-time tracking, tickets and other enabled modules.
+
+REDIS
+
+Redis is an optional cache used for selected temporary data. It is not HYPER's primary persistent database and the bot can operate without Redis.
+
+HOSTING INFRASTRUCTURE
+
+HYPER runs on hosting infrastructure selected by its developer. The hosting environment processes the technical information required to keep the bot online and operate its services.
+
+DISCORD
+
+HYPER communicates through Discord. Discord processes messages, interactions, account information and gateway events under its own Privacy Policy.
+
+
+6. WHEN INFORMATION IS VISIBLE OR SHARED
+
+HYPER does not sell users' personal information.
+
+Information handled by HYPER is used to operate the bot and its configured features. Some information is visible to authorized server administrators and staff through the tools they enable.
+
+For example:
+
+• Message and moderation logs are sent to the log channels configured by the server administrator.
+• Ticket information and ticket transcripts are available in the ticket or transcript channels configured by the server administrator.
+• Server statistics and tracking information are shown through the relevant bot commands and panels.
+• Vanity Role activity can be recorded in the log channel configured by the administrator.
+
+Server owners are responsible for managing channel permissions and deciding which staff members can access these records.
+
+HYPER also relies on Discord and the infrastructure providers used to host and operate the bot. Information is handled by those services as necessary to provide their services. Information is disclosed when required by applicable law.
+
+
+7. YOUR RIGHT TO DATA DELETION
+
+You have the right to request deletion of your personal data and information associated with your Discord server that is stored by HYPER.
+
+If you want your personal data or your server's data deleted from HYPER, contact the official Battlexa Development support server:
+
+SUPPORT SERVER: Battlexa Development
+INVITE LINK: https://discord.gg/ntwJsznns
+
+HOW TO REQUEST DELETION
+
+Join the support server and submit a data deletion request through the appropriate support channel or ticket.
+
+Clearly mention that you want your HYPER data deleted. Include the following details so the developer can identify the correct records:
+
+• Discord User ID — for a request to delete your personal data.
+• Server ID — for a request to delete data associated with your server.
+• The type of data or feature you want deleted, such as leveling data, tracker records, ticket information, server settings or other HYPER records.
+• Any additional details needed to identify the relevant information.
+
+Do not share your password, payment information or unnecessary sensitive information in a deletion request. Provide only the details required to identify the data.
+
+REQUEST VERIFICATION
+
+To protect user and server data, I verify deletion requests before processing them. If necessary, I will ask for reasonable confirmation that you own the Discord account or are authorized to request deletion of the server's data.
+
+WHAT HAPPENS AFTER YOU SUBMIT A REQUEST
+
+After verification, I review the request and delete the relevant data stored by HYPER, where deletion is technically possible and legally permitted.
+
+For a personal-data request, I review the HYPER records associated with the provided Discord User ID.
+
+For a server-data request, I review the HYPER records associated with the provided Server ID.
+
+I handle each request individually and contact you through the support process if clarification is required.
+
+IMPORTANT INFORMATION ABOUT DELETION
+
+Deleting data from HYPER's database does not automatically delete messages that have already been sent to Discord channels.
+
+For example, message logs, moderation logs and ticket transcripts already posted in your server remain Discord messages. You must contact your server administrator or staff and ask them to remove those messages or transcripts from Discord.
+
+Some records are retained when necessary for security, operational or legal reasons. I explain any applicable limitation during the support process.
+
+Removing HYPER from your server does not automatically delete data already stored by the bot. You must submit a deletion request through the official Battlexa Development support server to request removal of stored HYPER data.
+
+DATA DELETION REQUESTS ARE YOUR RIGHT. If you want your personal data or your server's data removed from HYPER, contact the support server using the link provided above.
+
+
+8. DATA RETENTION
+
+HYPER keeps information for as long as it is required to operate the relevant features, maintain server configurations, provide requested functionality and protect the service.
+
+Different features store different types of records. Server administrators can reset or remove certain feature data through the available commands and settings.
+
+When you want stored HYPER data deleted, submit a request using the process in Section 7. Removing the bot from a server alone does not erase previously stored records.
+
+
+9. DATA SECURITY
+
+I take reasonable steps to protect HYPER and the information stored by the bot. Access to the bot's infrastructure and database is restricted to authorized operation and maintenance.
+
+Server administrators must also protect their own channels. Private logs, ticket channels and transcript channels should have permissions limited to trusted staff members.
+
+No online service can promise absolute security. If you identify a privacy or security concern involving HYPER, report it through the official support server.
+
+
+10. YOUR CHOICES
+
+You can:
+
+• Ask your server administrator which HYPER features are enabled.
+• Ask your server administrator where logs and ticket transcripts are sent.
+• Ask the administrator to disable a feature or clear its records using the available bot settings and commands.
+• Leave a server that uses HYPER or ask its owner to remove the bot.
+• Request deletion of your personal data or your server's data stored by HYPER through the official Battlexa Development support server.
+
+
+11. POLICY UPDATES
+
+I update this Privacy Policy when HYPER's features or data practices change. The effective date at the top of this document shows when this version was published.
+
+The latest version is the version that applies to HYPER's current data practices.
+
+
+12. CONTACT
+
+For privacy questions, data deletion requests or support, contact me through the official Battlexa Development support server.
+
+Support Server: Battlexa Development
+Invite: https://discord.gg/ntwJsznns
+
+Developer: XtremeZod
+Discord ID: 1117415334438260748
+
+
+HYPER
+Privacy Policy
+Written and maintained by XtremeZod
